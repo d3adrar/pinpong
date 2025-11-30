@@ -1,0 +1,22 @@
+﻿<Window x:Class="PongGame.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Pong Game" Height="500" Width="800" KeyDown="Window_KeyDown" KeyUp="Window_KeyUp">
+    <Canvas x:Name="GameCanvas" Width="780" Height="480" Background="Black">
+        
+        <Rectangle x:Name="LeftPaddle" Width="20" Height="80" Fill="White" Canvas.Left="20" Canvas.Top="200"/>
+
+        
+        <Rectangle x:Name="RightPaddle" Width="20" Height="80" Fill="White" Canvas.Left="740" Canvas.Top="200"/>
+
+        
+        <Ellipse x:Name="Ball" Width="20" Height="20" Fill="White" Canvas.Left="380" Canvas.Top="230"/>
+
+        
+        <TextBlock x:Name="ScoreText" Text="0 : 0" Foreground="White" Canvas.Left="350" Canvas.Top="20" FontSize="24"/>
+
+        
+        <TextBlock x:Name="Instructions" Text="W/S - Левая ракетка | Нажмите SPACE для старта" Foreground="Gray" 
+                   Canvas.Left="200" Canvas.Top="440" FontSize="16"/>
+    </Canvas>
+</Window>
